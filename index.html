@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Arena Recheck · 炸弹人交手记录</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4ef;color:#142f35;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1020px,92%);margin:auto;padding-bottom:4rem}
+header,.row,nav,.labels,.pager{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:22px 0;border-bottom:1px solid #becbc7;font:700 13px monospace;letter-spacing:.09em}
+.mark{display:inline-block;width:13px;height:13px;background:#008375;box-shadow:6px -5px #a3e1be;margin-right:12px;vertical-align:middle}
+h1{font-size:clamp(28px,5vw,48px);margin:28px 0 6px;line-height:1.25;letter-spacing:-.04em}p{margin:8px 0 20px;color:#50626b}
+button,select{padding:10px 14px;border:1px solid #c6d1cc;border-radius:7px;background:white;color:inherit;font:inherit;cursor:pointer}
+button:disabled,select:disabled{opacity:.55;cursor:auto}button[aria-pressed=true]{background:#16363d;color:white;border-color:#16363d}
+button:focus-visible,select:focus-visible{outline:3px solid #f7aa64}nav{justify-content:start;gap:6px}
+.panel{background:white;border:1px solid #d5ddd7;border-radius:16px;padding:clamp(16px,4vw,32px);margin:18px 0}
+.hero{display:grid;grid-template-columns:1fr 2fr;align-items:center;gap:24px;margin:26px 0 12px}
+strong{font-size:clamp(44px,7vw,68px);font-weight:750;letter-spacing:-.06em;line-height:1.12;display:block}
+.labels{font-size:14px;font-weight:600}.labels i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.bar{display:flex;height:28px;overflow:hidden;border-radius:6px;gap:2px;margin:12px 0 8px}
+.win{background:#008577}.draw{background:#d1d9d4}.loss{background:#e38452}
+small,footer{color:#576a6b;font-size:14px}h2{margin:0;font-size:21px}.scroll{overflow:auto}
+table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px}
+th,td{border-bottom:1px solid #e4eae6;text-align:right;padding:11px 9px}th{font-weight:550;color:#587071;background:#f6f8f6}td:first-child,th:first-child{text-align:left}
+tr:hover{background:#fafaf5}.pager{margin-top:16px}#note{margin:16px 0 0;padding-top:14px;border-top:1px solid #d5ddd7;font-size:15px}
+#result{margin:0 0 12px}.status{font-weight:700}label{font-size:14px}select{margin-left:4px;max-width:100%}
+@media(max-width:670px){.hero{grid-template-columns:1fr;gap:12px}.labels{gap:4px;font-size:13px}.panel{padding:16px}nav button{padding:9px;font-size:14px}header{font-size:11px}}
+</style>
+<main>
+<header><span><i class="mark"></i>ARENA RECHECK</span><span>01 / 炸弹人 · 2026.12.15</span></header>
+<h1>同一份交卷，换个赛制呢？</h1>
+<p>每局只看两份程序谁的名次靠前。领先得 1 分，平局得半分。点选赛程，看看换一种比较方式会怎样。</p>
+<nav aria-label="赛程"><button data-run="full" aria-pressed="true">挑战 · 1,320 局</button>
+<button data-run="quick" aria-pressed="false">快测 · 330 局</button>
+<button data-run="duel" aria-pressed="false">换边单挑 · 50 局</button></nav>
+<section class="panel">
+<div class="row"><h2 id="heading">DeepSeek Flash 对 GPT-6 Astra</h2><label>每局人数 <select id="size"></select></label></div>
+<div class="hero" aria-live="polite">
+<div><small>左侧程序同场得分率</small><strong id="rate"></strong></div>
+<div><div class="labels"><span><i class="win"></i>领先 <b id="w"></b></span><span><i class="draw"></i>平局 <b id="d"></b></span><span><i class="loss"></i>落后 <b id="l"></b></span></div>
+<div class="bar" aria-hidden="true"><div class="win"></div><div class="draw"></div><div class="loss"></div></div>
+<small id="math"></small></div></div>
+<p id="note"></p>
+</section>
+
+<section class="panel">
+<h2>用自己的裁判输出验算</h2>
+<p>选择本地 results.json 文件，按你指定的两个程序统计交手结果。所有计算都在此浏览器内完成。导入前上方仅展示公开汇总。</p>
+<input id="file" aria-label="上游裁判输出 results.json" type="file" accept=".json,application/json" style="max-width:100%">
+<div class="row" style="margin-top:14px" id="pair">
+<label>左侧程序<select id="left" disabled></select></label>
+<label>右侧程序<select id="right" disabled></select></label>
+<button id="apply" disabled>核对这两份交卷</button>
+</div>
+<p id="msg" role="status"></p>
+<div id="detail" hidden>
+<div class="scroll"><table><thead><tr><th>局号</th><th>人数</th><th>种子</th><th>左侧名次</th><th>右侧名次</th><th>左侧结果</th></tr></thead><tbody id="body"></tbody></table></div>
+<div class="pager"><small id="range"></small><div><button id="prev">上一页</button> <button id="next">下一页</button></div></div>
+</div></section>
+<footer>默认统计来自 benchmarks.json。多人局领先不一定拿到第一。人数筛选后，每个同场记录仍然等权。这里不计算综合榜。</footer>
+</main>
+<script>
+'use strict';
+const summary=[{"event":"quick","games":330,"source_sha256":null,"schedule_seed":"2901751206365659390","by_size":[{"size":2,"seed":1662206814,"wdl":[0,0,2]},{"size":10,"seed":177790253,"wdl":[50,41,89]}],"wdl":[50,41,91],"score_percent":38.736,"bt":[152.58117732,305.91421026]},{"event":"full","games":1320,"source_sha256":null,"schedule_seed":"5380531053630727292","by_size":[{"size":2,"seed":755458888,"wdl":[0,2,0]},{"size":3,"seed":1785880200,"wdl":[41,1,12]},{"size":10,"seed":1085179153,"wdl":[55,39,86]}],"wdl":[96,42,98],"score_percent":49.576,"bt":[480.47932413,517.52609924]},{"event":"duel","games":50,"source_sha256":"3ef73349a7005b622334adfd05698933a06ef1fe90de8a542e8c54703b206855","by_size":[{"size":2,"seed_range":[121401,121425],"wdl":[2,33,15]}],"wdl":[2,33,15],"score_percent":37,"paired_maps":{"two_wins":1,"win_draw":0,"two_draws":11,"one_each":0,"loss_draw":11,"two_losses":2},"two_win_seeds":[121419]}];
+const el=id=>document.getElementById(id);
+const nav=Array.from(document.querySelectorAll('nav button'));
+let run='full',historyRows=[],records=[],page=0,subset=[];
+const option=(id,list)=>el(id).replaceChildren(...list.map(n=>new Option(n,n)));
+function setRun(key){
+  run=key;
+  const data=summary.find(g=>g.event===run);
+  for(const b of nav)b.setAttribute('aria-pressed',String(b.dataset.run===run));
+  const sizes=data?data.by_size.map(x=>x.size):Array.from(new Set(records.map(r=>r[1]))).sort((a,b)=>a-b);
+  option('size',sizes.length>1?['全部',...sizes]:sizes);
+  el('heading').textContent=data?'DeepSeek Flash 对 GPT-6 Astra':el('left').value+' 对 '+el('right').value;
+  el('detail').hidden=Boolean(data);
+  refresh();
+}
+function refresh(){
+  const n=Number(el('size').value);
+  const group=summary.find(g=>g.event===run);
+  const values=[0,0,0];
+  if(group){
+    for(const g of group.by_size) if(!n||n===g.size)g.wdl.forEach((x,i)=>values[i]+=x);
+  }else{
+    subset=records.filter(r=>!n||n===r[1]);
+    for(const r of subset)values[r[5]]++;
+    page=0;table();
+  }
+  const [w,d,l]=values, count=w+d+l;
+  ['w','d','l'].forEach((k,i)=>el(k).textContent=values[i]);
+  document.querySelectorAll('.bar div').forEach((e,i)=>{e.style.flex=values[i];e.hidden=!values[i]});
+  el('math').textContent='（'+w+' + '+d+' × 0.5）÷ '+count+' 局';
+  el('rate').textContent=(100*(w+d/2)/count).toFixed(2)+'%';
+  el('note').textContent=run==='duel'?'25 张地图，每张换边打两局。DeepSeek 的两场胜利都来自种子 121419。':group?'每种人数只抽了一张地图。试试切换人数，观察总分背后的差异。':'根据本机导入文件计算。点击顶部任一赛程可切回公开汇总。';
+}
+function table(){
+  el('body').replaceChildren();
+  for(const r of subset.slice(page*10,page*10+10)){
+    const tr=el('body').insertRow();
+    for(const value of [...r.slice(0,5),['领先','平局','落后'][r[5]]])tr.insertCell().textContent=value;
+  }
+  el('range').textContent=(1+page*10)+'–'+Math.min(subset.length,page*10+10)+' / '+subset.length+' 局';
+  el('prev').disabled=page===0;
+  el('next').disabled=(page+1)*10>=subset.length;
+}
+function parse(raw){
+  const games=JSON.parse(raw.replace(/^\uFEFF/,'')),players=new Set(),ids=new Set();
+  if(!Array.isArray(games)||!games.length)throw Error();
+  for(const {match,size,result:g} of games){
+    if(!Number.isInteger(match)||ids.has(match)||!Number.isInteger(size)||size<2||size>10||
+      g.valid_for_scoring!==true||!Array.isArray(g.errors)||g.errors.length!==size||g.errors.some(x=>x!==0)||
+      !Array.isArray(g.names)||g.names.length!==size||new Set(g.names).size!==size||
+      !g.names.every(x=>typeof x==='string'&&x.length>0&&x.length<200)||!Number.isInteger(g.seed)||
+      !Array.isArray(g.ranks)||g.ranks.length!==size||!g.ranks.every(x=>Number.isInteger(x)&&x>=1&&x<=size))throw Error();
+    ids.add(match);g.names.forEach(s=>players.add(s));
+  }
+  return [games,[...players]];
+}
+function selectPair(){
+  const a=el('left').value,b=el('right').value;
+  const found=[];
+  for(const {match,size,result:g} of historyRows){
+    const i=g.names.indexOf(a),j=g.names.indexOf(b);
+    if(i<0||j<0||i===j)continue;
+    found.push([match,size,g.seed,g.ranks[i],g.ranks[j],1+Math.sign(g.ranks[i]-g.ranks[j])]);
+  }
+  if(!found.length){el('msg').textContent='请选择同场出现过的两个不同程序。上方仍为上次结果。';return}
+  records=found;el('msg').textContent='已按左侧程序的视角计算，下面按局号顺序展示。';
+  records.sort((a,b)=>a[0]-b[0]);setRun('custom');
+}
+el('file').onchange=async function(){
+  if(!this.files.length)return;
+  const file=this.files[0];setRun('full');
+  el('apply').disabled=el('left').disabled=el('right').disabled=true;
+  option('left',[]);option('right',[]);
+  try{
+    if(file.size>100*1024*1024)throw Error();
+    const [games,names]=parse(await file.text());
+    historyRows=games;option('left',names);option('right',names);
+    el('right').selectedIndex=1;
+    el('apply').disabled=el('left').disabled=el('right').disabled=false;
+    selectPair();
+  }catch{el('msg').textContent='读取失败。请使用不超过 100 MB 的上游 results.json，排查重复局号、无效局和运行错误。';}
+};
+for(const b of nav)b.onclick=()=>setRun(b.dataset.run);
+el('apply').onclick=selectPair;
+el('prev').onclick=()=>{page--;table()};
+el('next').onclick=()=>{page++;table()};
+el('size').onchange=refresh;
+setRun('full');
+</script>
+</html>
