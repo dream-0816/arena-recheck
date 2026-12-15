@@ -1,0 +1,125 @@
+{
+  "definition": "Pairwise rank from the December submission's perspective. Draws count half.",
+  "upstream": "chen-006/meow-ai-arena@3baa074b2a9db79c755583d0d1669232a8ffb141",
+  "submission_sha256": "6e0280295b9478f48637379e230c883cc451a0aa54c9fe3f8827c27802576ba2",
+  "historical_astra_sha256": "ffa1355ef2a1387450c4d895da022af3d020c2a504d2df7830987d8c23cf8ee7",
+  "runs": [
+    {
+      "event": "quick",
+      "games": 330,
+      "source_sha256": null,
+      "schedule_seed": "2901751206365659390",
+      "by_size": [
+        {
+          "size": 2,
+          "seed": 1662206814,
+          "wdl": [
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "size": 10,
+          "seed": 177790253,
+          "wdl": [
+            50,
+            41,
+            89
+          ]
+        }
+      ],
+      "wdl": [
+        50,
+        41,
+        91
+      ],
+      "score_percent": 38.736,
+      "bt": [
+        152.58117732,
+        305.91421026
+      ]
+    },
+    {
+      "event": "full",
+      "games": 1320,
+      "source_sha256": null,
+      "schedule_seed": "5380531053630727292",
+      "by_size": [
+        {
+          "size": 2,
+          "seed": 755458888,
+          "wdl": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "size": 3,
+          "seed": 1785880200,
+          "wdl": [
+            41,
+            1,
+            12
+          ]
+        },
+        {
+          "size": 10,
+          "seed": 1085179153,
+          "wdl": [
+            55,
+            39,
+            86
+          ]
+        }
+      ],
+      "wdl": [
+        96,
+        42,
+        98
+      ],
+      "score_percent": 49.576,
+      "bt": [
+        480.47932413,
+        517.52609924
+      ]
+    },
+    {
+      "event": "duel",
+      "games": 50,
+      "source_sha256": "3ef73349a7005b622334adfd05698933a06ef1fe90de8a542e8c54703b206855",
+      "by_size": [
+        {
+          "size": 2,
+          "seed_range": [
+            121401,
+            121425
+          ],
+          "wdl": [
+            2,
+            33,
+            15
+          ]
+        }
+      ],
+      "wdl": [
+        2,
+        33,
+        15
+      ],
+      "score_percent": 37,
+      "paired_maps": {
+        "two_wins": 1,
+        "win_draw": 0,
+        "two_draws": 11,
+        "one_each": 0,
+        "loss_draw": 11,
+        "two_losses": 2
+      },
+      "two_win_seeds": [
+        121419
+      ]
+    }
+  ]
+}
