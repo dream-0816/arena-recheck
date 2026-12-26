@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>武林大会 · DeepSeek 1214 独立复测</title><style>
+:root {--ink:#152f30;--dim:#516760;--paper:#faf8f1;--edge:#d2d9cf;--red:#a23722;--green:#19685d}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.65 "Microsoft YaHei",system-ui,sans-serif}
+main{max-width:1070px;margin:0 auto;padding:46px 35px 56px}header{padding:0 0 22px;border-bottom:3px double var(--ink)}
+h1,h2{font-family:"Source Han Serif SC","SimSun",serif;line-height:1.35;margin:0}h1{font-size:clamp(32px,5vw,52px);letter-spacing:.03em;margin:12px 0}h2{font-size:24px;margin:36px 0 12px}
+h3{font-size:17px;margin:0 0 20px}a{color:var(--green)}.tag{color:var(--red);font-weight:700;letter-spacing:.12em}
+p{margin:10px 0}.muted,small{color:var(--dim);font-size:14px}strong{font-weight:700}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin:26px 0 12px}
+.graph{padding:18px 0 0;border-top:1px solid var(--ink)}.barrow{display:grid;grid-template-columns:108px 1fr 70px;align-items:center;margin:13px 0;font-size:14px}
+.track{height:12px;background:#e0e4da;border-radius:2px}.fill{background:var(--green);height:100%;border-radius:2px}.ref{background:var(--red)}
+.num,td{font-variant-numeric:tabular-nums;text-align:right}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:15px;white-space:nowrap}
+th,td{padding:11px 12px;border-bottom:1px solid var(--edge);text-align:right}th{font-weight:600;color:var(--dim);background:#efefe7}
+th:first-child,td:first-child{text-align:left}td:first-child{font-weight:600}.focus{color:var(--red)}
+summary{cursor:pointer;font-weight:700}details{margin:16px 0;padding:14px 0;border-top:1px solid var(--edge)}
+footer{margin-top:30px;padding-top:18px;border-top:2px solid var(--ink);font-size:14px;color:var(--dim)}
+@media(max-width:730px){main{padding:26px 18px}.grid{grid-template-columns:1fr;gap:22px}th,td{padding:9px 8px}.barrow{grid-template-columns:108px 1fr 63px}}
+@media print{body{background:white}main{padding:6px 8px}.scroll{overflow:visible}.graph,tr,header{break-inside:avoid}*{print-color-adjust:exact}details{display:none}}
+
+.cover{background:#142f30;color:#faf8f1;border-bottom:5px solid #be6434}
+.cover>div{max-width:1070px;margin:auto;padding:40px 35px 36px}
+.cover .tag{color:#efbe8c}.cover p{margin:14px 0 0;max-width:790px;line-height:1.85}.cover strong{color:#ffcf9b}
+nav{margin:22px 0 0;display:flex;flex-wrap:wrap;gap:9px 22px}nav a{font-size:14px;color:#ecede1;text-underline-offset:5px}
+main{padding-top:0}.mark{background:#e8efe9;border-left:3px solid var(--green);padding:15px 20px;margin:18px 0}
+.scroll td,.scroll th{text-align:right}.scroll td:first-child,.scroll th:first-child{text-align:left}
+section[id]{scroll-margin-top:20px}.scroll td{font-size:14px}
+.board tbody tr:last-child{background:#e3eee7}.board tbody tr:first-child td{color:#933a28}
+@media(max-width:730px){.cover>div{padding:30px 18px}.cover h1{font-size:31px}.scroll td{font-size:13px}h2{font-size:22px}.mark{padding:12px}}
+@media print{nav{display:none}.cover>div{padding:20px}.cover h1{font-size:30px}.scroll th,.scroll td{font-size:11px;padding:4px 6px}}
+</style></head><body>
+<div class="cover"><div><div class="tag">第 15 期　/　武林大会　 ·　 2026.12.25</div>
+<h1>两次 Max，一次追平原作名次</h1>
+<p>独立生成的两份程序分别排在 14 位正式选手中的第 5 和第 1。第二份与原作同名次，综合分仍低 <strong>54.23 分</strong>。本次只复测 17 人海选。两份作品不足以估计重复作答的获胜概率。</p>
+<nav><a href="#main">完整榜</a><a href="#why">同名次的差距</a><a href="#sample">四份快测</a><a href="#conditions">费用与例外</a><a href="#checks">复核方式</a></nav></div></div>
+<main><section id="main"><h2>完整海选　·　每份重打 19,980 局</h2>
+<p>作者原作在本机得到 <strong>+248.99</strong>，与发布的 +249.82 仅差 0.83 分。以下三份程序依次替换同一个席位，使用同一组对手、场地、种子和座位，彼此不直接交手。</p><div class="board">
+<div class="scroll"><table><thead><tr><th>席位</th><th>海选 / 17</th><th>正式 / 14</th><th>综合</th><th>单挑实力</th><th>混战实力</th><th>综合 95% 区间</th></tr></thead><tbody><tr><td>DS-00 原作</td><td>4</td><td>1</td><td>+248.99</td><td>+346.49</td><td>+151.48</td><td>+228.93 ～ +274.13</td></tr><tr><td>DS-01 Max</td><td>8</td><td>5</td><td>+93.06</td><td>+141.74</td><td>+44.39</td><td>+76.85 ～ +109.91</td></tr><tr><td>DS-02 Max</td><td>4</td><td>1</td><td>+194.76</td><td>+257.00</td><td>+132.52</td><td>+175.58 ～ +216.51</td></tr></tbody></table></div></div>
+<p>每次替换一份程序，沿用其余 76,596 局历史记录，用上游 Bradley–Terry 算法重算。海选榜含三名特邀选手。正式名次按同一榜剔除这三人后读取，不重新拟合。</p>
+<p class="muted">区间按原方法对地图整块重抽样 1,000 次，只衡量同一作品对场地变化的敏感度，不能表示模型重复作答的波动。</p>
+<details><summary>查看各自代入后的完整 17 人榜</summary>
+<div class="scroll"><table><thead><tr><th>名次</th><th>DS-00 原作</th><th>DS-01 Max</th><th>DS-02 Max</th></tr></thead><tbody><tr><td>1</td><td>gptfull  +681.36</td><td>gptfull  +680.46</td><td>gptfull  +672.98</td></tr><tr><td>2</td><td>gptnormal  +641.11</td><td>gptnormal  +631.89</td><td>gptnormal  +630.50</td></tr><tr><td>3</td><td>gptfish  +352.66</td><td>gptfish  +376.59</td><td>gptfish  +367.80</td></tr><tr><td>4</td><td>DS-00 原作  +248.99</td><td>neon  +194.06</td><td>DS-02 Max  +194.76</td></tr><tr><td>5</td><td>neon  +176.28</td><td>opus  +189.01</td><td>opus  +178.00</td></tr><tr><td>6</td><td>opus  +175.85</td><td>doubao  +177.02</td><td>neon  +169.35</td></tr><tr><td>7</td><td>doubao  +171.51</td><td>glm  +125.23</td><td>doubao  +164.25</td></tr><tr><td>8</td><td>glm  +99.73</td><td>DS-01 Max  +93.06</td><td>glm  +100.94</td></tr><tr><td>9</td><td>kimi  +49.81</td><td>kimi  +66.02</td><td>kimi  +59.90</td></tr><tr><td>10</td><td>qwen  +30.64</td><td>qwen  +45.95</td><td>qwen  +39.54</td></tr><tr><td>11</td><td>minimax  +23.33</td><td>minimax  +34.27</td><td>minimax  +35.21</td></tr><tr><td>12</td><td>mistral  -6.54</td><td>mistral  +12.30</td><td>mistral  +12.23</td></tr><tr><td>13</td><td>mimo  -320.43</td><td>mimo  -316.68</td><td>mimo  -315.33</td></tr><tr><td>14</td><td>motif  -512.75</td><td>motif  -507.67</td><td>motif  -511.66</td></tr><tr><td>15</td><td>k2  -541.67</td><td>k2  -530.93</td><td>k2  -533.14</td></tr><tr><td>16</td><td>sarvam  -556.74</td><td>sarvam  -553.48</td><td>sarvam  -552.67</td></tr><tr><td>17</td><td>cohere  -713.13</td><td>cohere  -717.10</td><td>cohere  -712.68</td></tr></tbody></table></div>
+</details>
+<p class="mark">按场地重抽样，第二份 Max 的海选名次 95% 区间为第 4–5，原作为第 4。第二份 Max 领先下一名 Opus 约 16.76 分，换一组场地，次序可能变化。</p>
+</section><section id="why"><h2>差距主要出在单挑</h2>
+<p>第二份 Max 的单挑实力值比本机原作低 89.49，混战低 18.96。对手不同，结果也会反过来。对 Neon 的单挑得分率从 58.33% 升至 71.67%，对 Mistral 则从 84.17% 降至 56.25%。</p>
+<div class="scroll"><table><thead><tr><th>席位</th><th>单挑胜 / 平 / 负</th><th>单挑差值</th><th>混战差值</th><th>异常人次</th></tr></thead><tbody><tr><td>DS-00 原作</td><td>5186 / 1 / 1533</td><td>基准</td><td>基准</td><td>0</td></tr><tr><td>DS-01 Max</td><td>4064 / 8 / 2648</td><td>-16.64</td><td>-11.79</td><td>8</td></tr><tr><td>DS-02 Max</td><td>4731 / 8 / 1981</td><td>-6.72</td><td>-1.92</td><td>1</td></tr></tbody></table></div>
+<p class="muted">差值按百分点计。异常人次覆盖所有选手，含状态异常或超时。相同赛程在作者历史记录中的两项得分率为 77.34% 和 77.15%。机器负载和限时搜索会带来波动。</p>
+<details><summary>按单挑对手查看</summary>
+<div class="scroll"><table><thead><tr><th>对手 / 场地</th><th>局数</th><th>DS-00 原作</th><th>DS-01 Max</th><th>DS-02 Max</th></tr></thead><tbody><tr><td>cohere</td><td>480</td><td>100.00%</td><td>100.00%</td><td>100.00%</td></tr><tr><td>doubao</td><td>240</td><td>58.33%</td><td>53.75%</td><td>67.50%</td></tr><tr><td>glm</td><td>480</td><td>70.83%</td><td>19.79%</td><td>55.62%</td></tr><tr><td>gptfish</td><td>240</td><td>46.04%</td><td>0.00%</td><td>20.42%</td></tr><tr><td>gptfull</td><td>240</td><td>0.42%</td><td>1.25%</td><td>0.83%</td></tr><tr><td>gptnormal</td><td>240</td><td>1.25%</td><td>0.00%</td><td>3.33%</td></tr><tr><td>k2</td><td>480</td><td>100.00%</td><td>99.58%</td><td>100.00%</td></tr><tr><td>kimi</td><td>480</td><td>88.75%</td><td>53.75%</td><td>67.92%</td></tr><tr><td>mimo</td><td>480</td><td>100.00%</td><td>100.00%</td><td>100.00%</td></tr><tr><td>minimax</td><td>480</td><td>83.75%</td><td>74.17%</td><td>60.83%</td></tr><tr><td>mistral</td><td>480</td><td>84.17%</td><td>52.29%</td><td>56.25%</td></tr><tr><td>motif</td><td>480</td><td>100.00%</td><td>100.00%</td><td>100.00%</td></tr><tr><td>neon</td><td>480</td><td>58.33%</td><td>31.25%</td><td>71.67%</td></tr><tr><td>opus</td><td>480</td><td>50.83%</td><td>30.83%</td><td>52.29%</td></tr><tr><td>qwen</td><td>480</td><td>90.83%</td><td>58.33%</td><td>76.25%</td></tr><tr><td>sarvam</td><td>480</td><td>100.00%</td><td>100.00%</td><td>99.58%</td></tr></tbody></table></div>
+</details>
+<details><summary>按混战场地查看</summary>
+<div class="scroll"><table><thead><tr><th>对手 / 场地</th><th>局数</th><th>DS-00 原作</th><th>DS-01 Max</th><th>DS-02 Max</th></tr></thead><tbody><tr><td>arena4</td><td>4488</td><td>75.71%</td><td>64.76%</td><td>74.87%</td></tr><tr><td>harbor4</td><td>4452</td><td>76.78%</td><td>66.79%</td><td>75.25%</td></tr><tr><td>temple4</td><td>4320</td><td>79.01%</td><td>64.49%</td><td>75.56%</td></tr></tbody></table></div>
+</details>
+</section><section id="sample"><h2>同场快测　·　每份 384 局</h2><p>High 只参加快测。每份程序打 192 局单挑和 192 局混战，图表使用同一组快测对局。</p><div class="grid"><section class="graph"><h3>一对一得分率</h3><div class="barrow"><strong>DS-00 原作</strong><div class="track"><div class="fill ref" style="width:67.708%"></div></div><span class="num">67.71%</span></div><div class="barrow"><strong>DS-01 Max</strong><div class="track"><div class="fill " style="width:56.25%"></div></div><span class="num">56.25%</span></div><div class="barrow"><strong>DS-02 Max</strong><div class="track"><div class="fill " style="width:63.542%"></div></div><span class="num">63.54%</span></div><div class="barrow"><strong>DS-03 High</strong><div class="track"><div class="fill " style="width:49.479%"></div></div><span class="num">49.48%</span></div></section><section class="graph"><h3>四人混战两两比较得分率</h3><div class="barrow"><strong>DS-00 原作</strong><div class="track"><div class="fill ref" style="width:76.823%"></div></div><span class="num">76.82%</span></div><div class="barrow"><strong>DS-01 Max</strong><div class="track"><div class="fill " style="width:65.191%"></div></div><span class="num">65.19%</span></div><div class="barrow"><strong>DS-02 Max</strong><div class="track"><div class="fill " style="width:73.698%"></div></div><span class="num">73.70%</span></div><div class="barrow"><strong>DS-03 High</strong><div class="track"><div class="fill " style="width:61.458%"></div></div><span class="num">61.46%</span></div></section></div>
+<p class="muted">两图均从 0% 起，满格 100%。红色为本机原作。单挑胜得 1 分，平得半分。混战先计名次与击杀，再与另外三人逐一比较，平分各得半分。</p>
+<p><strong>快测不产生海选名次。</strong>抽样覆盖 16 个对手和 9 张场地。单挑按对手与地图换边，混战按四个座位轮转，抽样种子为 1214。</p>
+<div class="scroll"><table><thead><tr><th>席位</th><th>胜 / 平 / 负</th><th>单挑得分率</th><th>混战两两比较得分率</th></tr></thead><tbody><tr><td>DS-00 原作</td><td>130 / 0 / 62</td><td>67.71%</td><td>76.82%</td></tr><tr><td>DS-01 Max</td><td>108 / 0 / 84</td><td>56.25%</td><td>65.19%</td></tr><tr><td>DS-02 Max</td><td>122 / 0 / 70</td><td>63.54%</td><td>73.70%</td></tr><tr><td>DS-03 High</td><td>95 / 0 / 97</td><td>49.48%</td><td>61.46%</td></tr></tbody></table></div></section><section id="conditions"><h2>考试用时与费用</h2>
+<div class="scroll"><table><thead><tr><th>席位</th><th>开始（北京）</th><th>有效用时</th><th>结束方式</th><th>输出 tokens</th><th>估算费用</th><th>峰时请求</th><th>未完整接收</th></tr></thead><tbody><tr><td>DS-01 Max</td><td>12:00:08</td><td>45 分 07 秒</td><td>自主交卷</td><td>170,786</td><td>¥1.28</td><td>0</td><td>0</td></tr><tr><td>DS-02 Max</td><td>12:45:40</td><td>46 分 25 秒</td><td>自主交卷</td><td>129,428</td><td>¥1.00</td><td>0</td><td>0</td></tr><tr><td>DS-03 High</td><td>13:32:22</td><td>48 分 18 秒</td><td>自主交卷</td><td>170,698</td><td>¥1.86</td><td>44</td><td>0</td></tr></tbody></table></div>
+<p>三场调用合计约 <strong>¥4.14</strong>。按请求开始时的北京时间和记录到的用量估算。跨时段、法定假日和不完整响应可能产生偏差，以服务商账单为准。</p>
+<p><strong>DS-01 Max</strong>　开场首分钟有 5 次 Windows 目录授权失败。第 7 分钟修复考场目录权限，未重开会话或补时，随后编译成功。该异常可能影响成绩，无法量化。</p>
+<p><strong>DS-02 Max</strong>　开场前已修正目录权限。与第一场同为 Max，两份答卷都保留。</p>
+<p><strong>DS-03 High</strong>　High 只有一份独立答卷，仅参加 384 局快测。14 点后有 44 次峰价请求。</p>
+</section><section id="checks"><h2>哪几处需要留意</h2>
+<p><strong>考试期间。</strong>三场依次进行，使用官方提示词和三份新会话。原始接口请求共 338 次，其中 294 次在闲时开始。考场使用 Windows 受限写入模式并关闭联网工具和子代理，无法据此证明命令行与宿主完全隔离。</p>
+<p><strong>对战期间。</strong>第一份 Max 的两局混战和第二份的一局混战出现单步超时。主榜保留全部结果。另行剔除这些局，两者仍是第 8 和第 4。扩大到对应地图、种子、分组的整组轮座，各剔除 12 局，两者排名仍不变，综合分变动都小于 0.05。</p>
+<p><strong>证据范围。</strong>这次可以复现原作的本地成绩，也可以独立生成一份名次相同的程序。三份新答卷不足以判断哪个思考档更强，更不能判断作者当初如何选择作品。</p></section><footer>参赛配置为 DeepSeek V4.1 Flash 1214（接口别名 deepseek-flash）与 DSH，独立会话，开发时间 45–60 分钟。考场副本沿用原版编译参数，仅调整临时目录的创建方式以兼容 Windows。<br><br>
+<a href="https://github.com/chen-006/meow-ai-arena/tree/8368186ced430649a8d615022792804e96727209/fight">上游源码和赛制</a> · 版本 8368186ced43 · 赛程校验 e76b1150fb541fc9<br><br><a href="https://github.com/dream-0816/arena-recheck/tree/main/fight">查看三份答卷、逐局记录与复测方法 →</a></footer></main></body></html>

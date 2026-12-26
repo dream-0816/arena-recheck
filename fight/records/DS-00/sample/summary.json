@@ -1,0 +1,19 @@
+{
+  "entry": "DS-00",
+  "size": "sample",
+  "new": {
+    "duel_games": 192,
+    "ffa_games": 192,
+    "duel_points_pct": 67.708,
+    "ffa_pair_points_pct": 76.823,
+    "abnormal_player_games": 0
+  },
+  "historical": {
+    "duel_games": 192,
+    "ffa_games": 192,
+    "duel_points_pct": 68.229,
+    "ffa_pair_points_pct": 74.74,
+    "abnormal_player_games": 0
+  },
+  "fallback": null
+}

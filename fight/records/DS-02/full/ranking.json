@@ -1,0 +1,318 @@
+{
+  "players": {
+    "gptfull": {
+      "rating": 672.9800200808662,
+      "rating_ci95": null,
+      "duel_rating": 958.0737723026136,
+      "duel_rating_ci95": null,
+      "ffa_rating": 387.88626785911873,
+      "ffa_rating_ci95": null,
+      "rank": 1,
+      "rank_ci95": null
+    },
+    "gptnormal": {
+      "rating": 630.5036063625453,
+      "rating_ci95": null,
+      "duel_rating": 813.6825988637547,
+      "duel_rating_ci95": null,
+      "ffa_rating": 447.3246138613358,
+      "ffa_rating_ci95": null,
+      "rank": 2,
+      "rank_ci95": null
+    },
+    "gptfish": {
+      "rating": 367.8019348477806,
+      "rating_ci95": null,
+      "duel_rating": 389.368641284626,
+      "duel_rating_ci95": null,
+      "ffa_rating": 346.23522841093524,
+      "ffa_rating_ci95": null,
+      "rank": 3,
+      "rank_ci95": null
+    },
+    "deepseek": {
+      "rating": 194.76000470011763,
+      "rating_ci95": null,
+      "duel_rating": 257.0022667649459,
+      "duel_rating_ci95": null,
+      "ffa_rating": 132.51774263528938,
+      "ffa_rating_ci95": null,
+      "rank": 4,
+      "rank_ci95": null
+    },
+    "opus": {
+      "rating": 177.9999542866606,
+      "rating_ci95": null,
+      "duel_rating": 270.23156139696056,
+      "duel_rating_ci95": null,
+      "ffa_rating": 85.76834717636063,
+      "ffa_rating_ci95": null,
+      "rank": 5,
+      "rank_ci95": null
+    },
+    "neon": {
+      "rating": 169.35368243505263,
+      "rating_ci95": null,
+      "duel_rating": 256.13817569683044,
+      "duel_rating_ci95": null,
+      "ffa_rating": 82.56918917327484,
+      "ffa_rating_ci95": null,
+      "rank": 6,
+      "rank_ci95": null
+    },
+    "doubao": {
+      "rating": 164.25362365098565,
+      "rating_ci95": null,
+      "duel_rating": 200.79828142067313,
+      "duel_rating_ci95": null,
+      "ffa_rating": 127.70896588129814,
+      "ffa_rating_ci95": null,
+      "rank": 7,
+      "rank_ci95": null
+    },
+    "glm": {
+      "rating": 100.94243565780515,
+      "rating_ci95": null,
+      "duel_rating": 223.50603073953712,
+      "duel_rating_ci95": null,
+      "ffa_rating": -21.62115942392682,
+      "ffa_rating_ci95": null,
+      "rank": 8,
+      "rank_ci95": null
+    },
+    "kimi": {
+      "rating": 59.901914484506364,
+      "rating_ci95": null,
+      "duel_rating": 113.19523388604443,
+      "duel_rating_ci95": null,
+      "ffa_rating": 6.608595082968291,
+      "ffa_rating_ci95": null,
+      "rank": 9,
+      "rank_ci95": null
+    },
+    "qwen": {
+      "rating": 39.54142355234073,
+      "rating_ci95": null,
+      "duel_rating": 85.56889805402514,
+      "duel_rating_ci95": null,
+      "ffa_rating": -6.486050949343677,
+      "ffa_rating_ci95": null,
+      "rank": 10,
+      "rank_ci95": null
+    },
+    "minimax": {
+      "rating": 35.20827900423858,
+      "rating_ci95": null,
+      "duel_rating": 35.238435668689945,
+      "duel_rating_ci95": null,
+      "ffa_rating": 35.17812233978721,
+      "ffa_rating_ci95": null,
+      "rank": 11,
+      "rank_ci95": null
+    },
+    "mistral": {
+      "rating": 12.228038903762346,
+      "rating_ci95": null,
+      "duel_rating": 122.60719496759528,
+      "duel_rating_ci95": null,
+      "ffa_rating": -98.15111716007058,
+      "ffa_rating_ci95": null,
+      "rank": 12,
+      "rank_ci95": null
+    },
+    "mimo": {
+      "rating": -315.32647674691566,
+      "rating_ci95": null,
+      "duel_rating": -345.5496702430544,
+      "duel_rating_ci95": null,
+      "ffa_rating": -285.103283250777,
+      "ffa_rating_ci95": null,
+      "rank": 13,
+      "rank_ci95": null
+    },
+    "motif": {
+      "rating": -511.6625550484704,
+      "rating_ci95": null,
+      "duel_rating": -733.0217740388506,
+      "duel_rating_ci95": null,
+      "ffa_rating": -290.3033360580902,
+      "ffa_rating_ci95": null,
+      "rank": 14,
+      "rank_ci95": null
+    },
+    "k2": {
+      "rating": -533.1435032030553,
+      "rating_ci95": null,
+      "duel_rating": -908.5733657246186,
+      "duel_rating_ci95": null,
+      "ffa_rating": -157.713640681492,
+      "ffa_rating_ci95": null,
+      "rank": 15,
+      "rank_ci95": null
+    },
+    "sarvam": {
+      "rating": -552.6662285712307,
+      "rating_ci95": null,
+      "duel_rating": -758.0423721215658,
+      "duel_rating_ci95": null,
+      "ffa_rating": -347.2900850208957,
+      "ffa_rating_ci95": null,
+      "rank": 16,
+      "rank_ci95": null
+    },
+    "cohere": {
+      "rating": -712.6761543969898,
+      "rating_ci95": null,
+      "duel_rating": -980.2239089182071,
+      "duel_rating_ci95": null,
+      "ffa_rating": -445.1283998757724,
+      "ffa_rating_ci95": null,
+      "rank": 17,
+      "rank_ci95": null
+    }
+  },
+  "ranking": [
+    "gptfull",
+    "gptnormal",
+    "gptfish",
+    "deepseek",
+    "opus",
+    "neon",
+    "doubao",
+    "glm",
+    "kimi",
+    "qwen",
+    "minimax",
+    "mistral",
+    "mimo",
+    "motif",
+    "k2",
+    "sarvam",
+    "cohere"
+  ],
+  "gaps": [
+    {
+      "higher": "gptfull",
+      "lower": "gptnormal",
+      "diff": 42.47641371832094,
+      "ci95": null,
+      "within_error": false
+    },
+    {
+      "higher": "gptnormal",
+      "lower": "gptfish",
+      "diff": 262.70167151476466,
+      "ci95": null,
+      "within_error": false
+    },
+    {
+      "higher": "gptfish",
+      "lower": "deepseek",
+      "diff": 173.04193014766298,
+      "ci95": null,
+      "within_error": false
+    },
+    {
+      "higher": "deepseek",
+      "lower": "opus",
+      "diff": 16.760050413457037,
+      "ci95": null,
+      "within_error": false
+    },
+    {
+      "higher": "opus",
+      "lower": "neon",
+      "diff": 8.646271851607963,
+      "ci95": null,
+      "within_error": false
+    },
+    {
+      "higher": "neon",
+      "lower": "doubao",
+      "diff": 5.100058784066988,
+      "ci95": null,
+      "within_error": false
+    },
+    {
+      "higher": "doubao",
+      "lower": "glm",
+      "diff": 63.311187993180496,
+      "ci95": null,
+      "within_error": false
+    },
+    {
+      "higher": "glm",
+      "lower": "kimi",
+      "diff": 41.040521173298785,
+      "ci95": null,
+      "within_error": false
+    },
+    {
+      "higher": "kimi",
+      "lower": "qwen",
+      "diff": 20.360490932165632,
+      "ci95": null,
+      "within_error": false
+    },
+    {
+      "higher": "qwen",
+      "lower": "minimax",
+      "diff": 4.333144548102155,
+      "ci95": null,
+      "within_error": false
+    },
+    {
+      "higher": "minimax",
+      "lower": "mistral",
+      "diff": 22.98024010047623,
+      "ci95": null,
+      "within_error": false
+    },
+    {
+      "higher": "mistral",
+      "lower": "mimo",
+      "diff": 327.554515650678,
+      "ci95": null,
+      "within_error": false
+    },
+    {
+      "higher": "mimo",
+      "lower": "motif",
+      "diff": 196.33607830155472,
+      "ci95": null,
+      "within_error": false
+    },
+    {
+      "higher": "motif",
+      "lower": "k2",
+      "diff": 21.480948154584894,
+      "ci95": null,
+      "within_error": false
+    },
+    {
+      "higher": "k2",
+      "lower": "sarvam",
+      "diff": 19.52272536817543,
+      "ci95": null,
+      "within_error": false
+    },
+    {
+      "higher": "sarvam",
+      "lower": "cohere",
+      "diff": 160.00992582575907,
+      "ci95": null,
+      "within_error": false
+    }
+  ],
+  "boot": 0,
+  "boot_requested": 0,
+  "maps": {
+    "duel": 6,
+    "ffa": 3
+  },
+  "comparisons": {
+    "duel": 51360,
+    "ffa": 271296
+  },
+  "method": "Bradley-Terry 实力值（bt.py，胜 1 平 0.5，每对加一局虚拟平局，刻度 400/ln10，全体选手的平均 = 0）。一对一用全部小局；四人局每局四人两两比得分（名次分 + 击杀分），一局 6 组比较。个人实力值 = 两项平均，高者靠前；相同先比一对一实力值，再按 draw_seed:ranking 固定抽签。区间：两项各自在本项内部按地图整块重抽样（图数不变），每次两项都重新拟合再平均，共 0 次，取 2.5%～97.5% 分位；相邻两名个人实力值之差的区间含 0 记\"差距在误差内\"，名次不变、不加赛。区间只反映这些地图和这批对手下的波动。"
+}

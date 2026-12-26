@@ -1,0 +1,9 @@
+.local/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+*.exe
+状态卡.md
+*.zip

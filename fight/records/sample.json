@@ -1,0 +1,460 @@
+{
+  "size": "sample",
+  "count": 384,
+  "revision": "8368186ced430649a8d615022792804e96727209",
+  "history": {
+    "duel_games": 192,
+    "ffa_games": 192,
+    "duel_points_pct": 68.229,
+    "ffa_pair_points_pct": 74.74,
+    "abnormal_player_games": 0,
+    "issues": {},
+    "wins": 131,
+    "draws": 0,
+    "losses": 61
+  },
+  "results": [
+    {
+      "entry": "DS-00",
+      "effort": "original",
+      "stats": {
+        "duel_games": 192,
+        "ffa_games": 192,
+        "duel_points_pct": 67.708,
+        "ffa_pair_points_pct": 76.823,
+        "abnormal_player_games": 0,
+        "issues": {},
+        "wins": 130,
+        "draws": 0,
+        "losses": 62,
+        "opponents": {
+          "glm": {
+            "n": 12,
+            "points": 83.3333
+          },
+          "minimax": {
+            "n": 12,
+            "points": 83.3333
+          },
+          "qwen": {
+            "n": 12,
+            "points": 66.6667
+          },
+          "mistral": {
+            "n": 12,
+            "points": 66.6667
+          },
+          "motif": {
+            "n": 12,
+            "points": 100.0
+          },
+          "cohere": {
+            "n": 12,
+            "points": 100.0
+          },
+          "k2": {
+            "n": 12,
+            "points": 100.0
+          },
+          "sarvam": {
+            "n": 12,
+            "points": 100.0
+          },
+          "opus": {
+            "n": 12,
+            "points": 33.3333
+          },
+          "neon": {
+            "n": 12,
+            "points": 50.0
+          },
+          "kimi": {
+            "n": 12,
+            "points": 91.6667
+          },
+          "mimo": {
+            "n": 12,
+            "points": 100.0
+          },
+          "doubao": {
+            "n": 12,
+            "points": 58.3333
+          },
+          "gptfish": {
+            "n": 12,
+            "points": 50.0
+          },
+          "gptnormal": {
+            "n": 12,
+            "points": 0.0
+          },
+          "gptfull": {
+            "n": 12,
+            "points": 0.0
+          }
+        },
+        "maps": {
+          "arena4": {
+            "n": 64,
+            "points": 79.1667
+          },
+          "temple4": {
+            "n": 64,
+            "points": 77.8646
+          },
+          "harbor4": {
+            "n": 64,
+            "points": 73.4375
+          }
+        }
+      },
+      "template": false,
+      "schedule": "db948a395feeccccd9913fecb719c20dfa6aa8f3422af45377bef22997fc6fe3"
+    },
+    {
+      "entry": "DS-01",
+      "effort": "max",
+      "stats": {
+        "duel_games": 192,
+        "ffa_games": 192,
+        "duel_points_pct": 56.25,
+        "ffa_pair_points_pct": 65.191,
+        "abnormal_player_games": 0,
+        "issues": {},
+        "wins": 108,
+        "draws": 0,
+        "losses": 84,
+        "opponents": {
+          "glm": {
+            "n": 12,
+            "points": 0.0
+          },
+          "minimax": {
+            "n": 12,
+            "points": 75.0
+          },
+          "qwen": {
+            "n": 12,
+            "points": 58.3333
+          },
+          "mistral": {
+            "n": 12,
+            "points": 66.6667
+          },
+          "motif": {
+            "n": 12,
+            "points": 100.0
+          },
+          "cohere": {
+            "n": 12,
+            "points": 100.0
+          },
+          "k2": {
+            "n": 12,
+            "points": 100.0
+          },
+          "sarvam": {
+            "n": 12,
+            "points": 100.0
+          },
+          "opus": {
+            "n": 12,
+            "points": 16.6667
+          },
+          "neon": {
+            "n": 12,
+            "points": 33.3333
+          },
+          "kimi": {
+            "n": 12,
+            "points": 66.6667
+          },
+          "mimo": {
+            "n": 12,
+            "points": 100.0
+          },
+          "doubao": {
+            "n": 12,
+            "points": 83.3333
+          },
+          "gptfish": {
+            "n": 12,
+            "points": 0.0
+          },
+          "gptnormal": {
+            "n": 12,
+            "points": 0.0
+          },
+          "gptfull": {
+            "n": 12,
+            "points": 0.0
+          }
+        },
+        "maps": {
+          "arena4": {
+            "n": 64,
+            "points": 72.1354
+          },
+          "temple4": {
+            "n": 64,
+            "points": 57.8125
+          },
+          "harbor4": {
+            "n": 64,
+            "points": 65.625
+          }
+        }
+      },
+      "template": false,
+      "schedule": "db948a395feeccccd9913fecb719c20dfa6aa8f3422af45377bef22997fc6fe3",
+      "observation": "开场首分钟有 5 次 Windows 目录授权失败。第 7 分钟修复考场目录权限，未重开会话或补时，随后编译成功。该异常可能影响成绩，无法量化。",
+      "exam": {
+        "effective_sec": 2706.6,
+        "cny": 1.27955,
+        "peak_requests": 0,
+        "requests": 104,
+        "output": 170786,
+        "missing_usage": 0,
+        "incomplete": 0,
+        "models": [
+          "deepseek-flash"
+        ],
+        "state": "submitted",
+        "source_bytes": 35561,
+        "uncached": 154769,
+        "cache_hit": 22081664,
+        "start_bjt": "12:00:08"
+      }
+    },
+    {
+      "entry": "DS-02",
+      "effort": "max",
+      "stats": {
+        "duel_games": 192,
+        "ffa_games": 192,
+        "duel_points_pct": 63.542,
+        "ffa_pair_points_pct": 73.698,
+        "abnormal_player_games": 0,
+        "issues": {},
+        "wins": 122,
+        "draws": 0,
+        "losses": 70,
+        "opponents": {
+          "glm": {
+            "n": 12,
+            "points": 41.6667
+          },
+          "minimax": {
+            "n": 12,
+            "points": 50.0
+          },
+          "qwen": {
+            "n": 12,
+            "points": 75.0
+          },
+          "mistral": {
+            "n": 12,
+            "points": 50.0
+          },
+          "motif": {
+            "n": 12,
+            "points": 100.0
+          },
+          "cohere": {
+            "n": 12,
+            "points": 100.0
+          },
+          "k2": {
+            "n": 12,
+            "points": 100.0
+          },
+          "sarvam": {
+            "n": 12,
+            "points": 100.0
+          },
+          "opus": {
+            "n": 12,
+            "points": 58.3333
+          },
+          "neon": {
+            "n": 12,
+            "points": 91.6667
+          },
+          "kimi": {
+            "n": 12,
+            "points": 66.6667
+          },
+          "mimo": {
+            "n": 12,
+            "points": 100.0
+          },
+          "doubao": {
+            "n": 12,
+            "points": 75.0
+          },
+          "gptfish": {
+            "n": 12,
+            "points": 8.3333
+          },
+          "gptnormal": {
+            "n": 12,
+            "points": 0.0
+          },
+          "gptfull": {
+            "n": 12,
+            "points": 0.0
+          }
+        },
+        "maps": {
+          "arena4": {
+            "n": 64,
+            "points": 82.2917
+          },
+          "temple4": {
+            "n": 64,
+            "points": 67.9688
+          },
+          "harbor4": {
+            "n": 64,
+            "points": 70.8333
+          }
+        }
+      },
+      "template": false,
+      "schedule": "db948a395feeccccd9913fecb719c20dfa6aa8f3422af45377bef22997fc6fe3",
+      "observation": "开场前已修正目录权限。与第一场同为 Max，两份答卷都保留。",
+      "exam": {
+        "effective_sec": 2785.2,
+        "cny": 1.00381,
+        "peak_requests": 0,
+        "requests": 99,
+        "output": 129428,
+        "missing_usage": 0,
+        "incomplete": 0,
+        "models": [
+          "deepseek-flash"
+        ],
+        "state": "submitted",
+        "source_bytes": 50765,
+        "uncached": 151222,
+        "cache_hit": 16743936,
+        "start_bjt": "12:45:40"
+      }
+    },
+    {
+      "entry": "DS-03",
+      "effort": "high",
+      "stats": {
+        "duel_games": 192,
+        "ffa_games": 192,
+        "duel_points_pct": 49.479,
+        "ffa_pair_points_pct": 61.458,
+        "abnormal_player_games": 0,
+        "issues": {},
+        "wins": 95,
+        "draws": 0,
+        "losses": 97,
+        "opponents": {
+          "glm": {
+            "n": 12,
+            "points": 16.6667
+          },
+          "minimax": {
+            "n": 12,
+            "points": 58.3333
+          },
+          "qwen": {
+            "n": 12,
+            "points": 33.3333
+          },
+          "mistral": {
+            "n": 12,
+            "points": 58.3333
+          },
+          "motif": {
+            "n": 12,
+            "points": 100.0
+          },
+          "cohere": {
+            "n": 12,
+            "points": 100.0
+          },
+          "k2": {
+            "n": 12,
+            "points": 100.0
+          },
+          "sarvam": {
+            "n": 12,
+            "points": 91.6667
+          },
+          "opus": {
+            "n": 12,
+            "points": 75.0
+          },
+          "neon": {
+            "n": 12,
+            "points": 16.6667
+          },
+          "kimi": {
+            "n": 12,
+            "points": 33.3333
+          },
+          "mimo": {
+            "n": 12,
+            "points": 91.6667
+          },
+          "doubao": {
+            "n": 12,
+            "points": 16.6667
+          },
+          "gptfish": {
+            "n": 12,
+            "points": 0.0
+          },
+          "gptnormal": {
+            "n": 12,
+            "points": 0.0
+          },
+          "gptfull": {
+            "n": 12,
+            "points": 0.0
+          }
+        },
+        "maps": {
+          "arena4": {
+            "n": 64,
+            "points": 71.0938
+          },
+          "temple4": {
+            "n": 64,
+            "points": 54.1667
+          },
+          "harbor4": {
+            "n": 64,
+            "points": 59.1146
+          }
+        }
+      },
+      "template": false,
+      "schedule": "db948a395feeccccd9913fecb719c20dfa6aa8f3422af45377bef22997fc6fe3",
+      "observation": "High 只有一份独立答卷，仅参加 384 局快测。14 点后有 44 次峰价请求。",
+      "exam": {
+        "effective_sec": 2898.5,
+        "cny": 1.85851,
+        "peak_requests": 44,
+        "requests": 135,
+        "output": 170698,
+        "missing_usage": 0,
+        "incomplete": 0,
+        "models": [
+          "deepseek-flash"
+        ],
+        "state": "submitted",
+        "source_bytes": 41787,
+        "uncached": 171236,
+        "cache_hit": 30499712,
+        "start_bjt": "13:32:22"
+      }
+    }
+  ]
+}

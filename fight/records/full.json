@@ -1,0 +1,638 @@
+{
+  "size": "full",
+  "count": 19980,
+  "revision": "8368186ced430649a8d615022792804e96727209",
+  "history": {
+    "duel_games": 6720,
+    "ffa_games": 13260,
+    "duel_points_pct": 77.344,
+    "ffa_pair_points_pct": 77.151,
+    "abnormal_player_games": 4,
+    "issues": {
+      "qwen": 2,
+      "cohere": 1,
+      "sarvam": 1
+    },
+    "wins": 5197,
+    "draws": 1,
+    "losses": 1522
+  },
+  "results": [
+    {
+      "entry": "DS-00",
+      "effort": "original",
+      "stats": {
+        "duel_games": 6720,
+        "ffa_games": 13260,
+        "duel_points_pct": 77.18,
+        "ffa_pair_points_pct": 77.146,
+        "abnormal_player_games": 0,
+        "issues": {},
+        "wins": 5186,
+        "draws": 1,
+        "losses": 1533,
+        "opponents": {
+          "glm": {
+            "n": 480,
+            "points": 70.8333
+          },
+          "minimax": {
+            "n": 480,
+            "points": 83.75
+          },
+          "qwen": {
+            "n": 480,
+            "points": 90.8333
+          },
+          "mistral": {
+            "n": 480,
+            "points": 84.1667
+          },
+          "motif": {
+            "n": 480,
+            "points": 100.0
+          },
+          "cohere": {
+            "n": 480,
+            "points": 100.0
+          },
+          "k2": {
+            "n": 480,
+            "points": 100.0
+          },
+          "sarvam": {
+            "n": 480,
+            "points": 100.0
+          },
+          "opus": {
+            "n": 480,
+            "points": 50.8333
+          },
+          "neon": {
+            "n": 480,
+            "points": 58.3333
+          },
+          "kimi": {
+            "n": 480,
+            "points": 88.75
+          },
+          "mimo": {
+            "n": 480,
+            "points": 100.0
+          },
+          "doubao": {
+            "n": 240,
+            "points": 58.3333
+          },
+          "gptfish": {
+            "n": 240,
+            "points": 46.0417
+          },
+          "gptnormal": {
+            "n": 240,
+            "points": 1.25
+          },
+          "gptfull": {
+            "n": 240,
+            "points": 0.4167
+          }
+        },
+        "maps": {
+          "arena4": {
+            "n": 4488,
+            "points": 75.713
+          },
+          "harbor4": {
+            "n": 4452,
+            "points": 76.7782
+          },
+          "temple4": {
+            "n": 4320,
+            "points": 79.0123
+          }
+        }
+      },
+      "template": false,
+      "schedule": "e76b1150fb541fc9388b5c28d83d3d47dd1c98ad13be98fc2f69d20e744af09b",
+      "bootstrap": 1000,
+      "board": [
+        {
+          "name": "gptfull",
+          "score": 681.3558728069264
+        },
+        {
+          "name": "gptnormal",
+          "score": 641.1075431972802
+        },
+        {
+          "name": "gptfish",
+          "score": 352.65563989322254
+        },
+        {
+          "name": "deepseek",
+          "score": 248.9856785052259
+        },
+        {
+          "name": "neon",
+          "score": 176.28070637836106
+        },
+        {
+          "name": "opus",
+          "score": 175.8514786214157
+        },
+        {
+          "name": "doubao",
+          "score": 171.50910449750126
+        },
+        {
+          "name": "glm",
+          "score": 99.72612429522133
+        },
+        {
+          "name": "kimi",
+          "score": 49.81268012677686
+        },
+        {
+          "name": "qwen",
+          "score": 30.63973731838692
+        },
+        {
+          "name": "minimax",
+          "score": 23.328991292345123
+        },
+        {
+          "name": "mistral",
+          "score": -6.537364258300343
+        },
+        {
+          "name": "mimo",
+          "score": -320.42840339594716
+        },
+        {
+          "name": "motif",
+          "score": -512.7459727790742
+        },
+        {
+          "name": "k2",
+          "score": -541.6678233399737
+        },
+        {
+          "name": "sarvam",
+          "score": -556.7395818331039
+        },
+        {
+          "name": "cohere",
+          "score": -713.134411326264
+        }
+      ],
+      "regular_rank": 1,
+      "ranking": {
+        "rating": 248.9856785052259,
+        "rating_ci95": [
+          228.92961523565702,
+          274.1255139074715
+        ],
+        "duel_rating": 346.49006120385076,
+        "duel_rating_ci95": [
+          312.9981067662666,
+          393.01747235074765
+        ],
+        "ffa_rating": 151.48129580660105,
+        "ffa_rating_ci95": [
+          130.17184999229278,
+          178.0000933157767
+        ],
+        "rank": 4,
+        "rank_ci95": [
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "entry": "DS-01",
+      "effort": "max",
+      "stats": {
+        "duel_games": 6720,
+        "ffa_games": 13260,
+        "duel_points_pct": 60.536,
+        "ffa_pair_points_pct": 65.356,
+        "abnormal_player_games": 8,
+        "issues": {
+          "deepseek": 2,
+          "opus": 2,
+          "minimax": 2,
+          "qwen": 2
+        },
+        "wins": 4064,
+        "draws": 8,
+        "losses": 2648,
+        "opponents": {
+          "glm": {
+            "n": 480,
+            "points": 19.7917
+          },
+          "minimax": {
+            "n": 480,
+            "points": 74.1667
+          },
+          "qwen": {
+            "n": 480,
+            "points": 58.3333
+          },
+          "mistral": {
+            "n": 480,
+            "points": 52.2917
+          },
+          "motif": {
+            "n": 480,
+            "points": 100.0
+          },
+          "cohere": {
+            "n": 480,
+            "points": 100.0
+          },
+          "k2": {
+            "n": 480,
+            "points": 99.5833
+          },
+          "sarvam": {
+            "n": 480,
+            "points": 100.0
+          },
+          "opus": {
+            "n": 480,
+            "points": 30.8333
+          },
+          "neon": {
+            "n": 480,
+            "points": 31.25
+          },
+          "kimi": {
+            "n": 480,
+            "points": 53.75
+          },
+          "mimo": {
+            "n": 480,
+            "points": 100.0
+          },
+          "doubao": {
+            "n": 240,
+            "points": 53.75
+          },
+          "gptfish": {
+            "n": 240,
+            "points": 0.0
+          },
+          "gptnormal": {
+            "n": 240,
+            "points": 0.0
+          },
+          "gptfull": {
+            "n": 240,
+            "points": 1.25
+          }
+        },
+        "maps": {
+          "arena4": {
+            "n": 4488,
+            "points": 64.7616
+          },
+          "harbor4": {
+            "n": 4452,
+            "points": 66.7902
+          },
+          "temple4": {
+            "n": 4320,
+            "points": 64.4946
+          }
+        }
+      },
+      "template": false,
+      "schedule": "e76b1150fb541fc9388b5c28d83d3d47dd1c98ad13be98fc2f69d20e744af09b",
+      "observation": "开场首分钟有 5 次 Windows 目录授权失败。第 7 分钟修复考场目录权限，未重开会话或补时，随后编译成功。该异常可能影响成绩，无法量化。",
+      "exam": {
+        "effective_sec": 2706.6,
+        "cny": 1.27955,
+        "peak_requests": 0,
+        "requests": 104,
+        "output": 170786,
+        "missing_usage": 0,
+        "incomplete": 0,
+        "models": [
+          "deepseek-flash"
+        ],
+        "state": "submitted",
+        "source_bytes": 35561,
+        "uncached": 154769,
+        "cache_hit": 22081664,
+        "start_bjt": "12:00:08"
+      },
+      "bootstrap": 1000,
+      "board": [
+        {
+          "name": "gptfull",
+          "score": 680.4599243314693
+        },
+        {
+          "name": "gptnormal",
+          "score": 631.8941874178765
+        },
+        {
+          "name": "gptfish",
+          "score": 376.59479493626077
+        },
+        {
+          "name": "neon",
+          "score": 194.06293595159113
+        },
+        {
+          "name": "opus",
+          "score": 189.010665265966
+        },
+        {
+          "name": "doubao",
+          "score": 177.0157998852716
+        },
+        {
+          "name": "glm",
+          "score": 125.22953424205413
+        },
+        {
+          "name": "deepseek",
+          "score": 93.06330266424322
+        },
+        {
+          "name": "kimi",
+          "score": 66.01742339256337
+        },
+        {
+          "name": "qwen",
+          "score": 45.951890847783794
+        },
+        {
+          "name": "minimax",
+          "score": 34.26597589908526
+        },
+        {
+          "name": "mistral",
+          "score": 12.298963758261529
+        },
+        {
+          "name": "mimo",
+          "score": -316.67986390369197
+        },
+        {
+          "name": "motif",
+          "score": -507.668441289857
+        },
+        {
+          "name": "k2",
+          "score": -530.9345100167862
+        },
+        {
+          "name": "sarvam",
+          "score": -553.4824772031689
+        },
+        {
+          "name": "cohere",
+          "score": -717.1001061789225
+        }
+      ],
+      "regular_rank": 5,
+      "ranking": {
+        "rating": 93.06330266424322,
+        "rating_ci95": [
+          76.84969664251597,
+          109.91476931346413
+        ],
+        "duel_rating": 141.73858504675272,
+        "duel_rating_ci95": [
+          112.37788136265806,
+          174.09913614371928
+        ],
+        "ffa_rating": 44.38802028173372,
+        "ffa_rating_ci95": [
+          32.59705228298565,
+          56.39822501948685
+        ],
+        "rank": 8,
+        "rank_ci95": [
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "entry": "DS-02",
+      "effort": "max",
+      "stats": {
+        "duel_games": 6720,
+        "ffa_games": 13260,
+        "duel_points_pct": 70.461,
+        "ffa_pair_points_pct": 75.222,
+        "abnormal_player_games": 1,
+        "issues": {
+          "deepseek": 1
+        },
+        "wins": 4731,
+        "draws": 8,
+        "losses": 1981,
+        "opponents": {
+          "glm": {
+            "n": 480,
+            "points": 55.625
+          },
+          "minimax": {
+            "n": 480,
+            "points": 60.8333
+          },
+          "qwen": {
+            "n": 480,
+            "points": 76.25
+          },
+          "mistral": {
+            "n": 480,
+            "points": 56.25
+          },
+          "motif": {
+            "n": 480,
+            "points": 100.0
+          },
+          "cohere": {
+            "n": 480,
+            "points": 100.0
+          },
+          "k2": {
+            "n": 480,
+            "points": 100.0
+          },
+          "sarvam": {
+            "n": 480,
+            "points": 99.5833
+          },
+          "opus": {
+            "n": 480,
+            "points": 52.2917
+          },
+          "neon": {
+            "n": 480,
+            "points": 71.6667
+          },
+          "kimi": {
+            "n": 480,
+            "points": 67.9167
+          },
+          "mimo": {
+            "n": 480,
+            "points": 100.0
+          },
+          "doubao": {
+            "n": 240,
+            "points": 67.5
+          },
+          "gptfish": {
+            "n": 240,
+            "points": 20.4167
+          },
+          "gptnormal": {
+            "n": 240,
+            "points": 3.3333
+          },
+          "gptfull": {
+            "n": 240,
+            "points": 0.8333
+          }
+        },
+        "maps": {
+          "arena4": {
+            "n": 4488,
+            "points": 74.87
+          },
+          "harbor4": {
+            "n": 4452,
+            "points": 75.2471
+          },
+          "temple4": {
+            "n": 4320,
+            "points": 75.5633
+          }
+        }
+      },
+      "template": false,
+      "schedule": "e76b1150fb541fc9388b5c28d83d3d47dd1c98ad13be98fc2f69d20e744af09b",
+      "observation": "开场前已修正目录权限。与第一场同为 Max，两份答卷都保留。",
+      "exam": {
+        "effective_sec": 2785.2,
+        "cny": 1.00381,
+        "peak_requests": 0,
+        "requests": 99,
+        "output": 129428,
+        "missing_usage": 0,
+        "incomplete": 0,
+        "models": [
+          "deepseek-flash"
+        ],
+        "state": "submitted",
+        "source_bytes": 50765,
+        "uncached": 151222,
+        "cache_hit": 16743936,
+        "start_bjt": "12:45:40"
+      },
+      "bootstrap": 1000,
+      "board": [
+        {
+          "name": "gptfull",
+          "score": 672.9800200808662
+        },
+        {
+          "name": "gptnormal",
+          "score": 630.5036063625453
+        },
+        {
+          "name": "gptfish",
+          "score": 367.8019348477806
+        },
+        {
+          "name": "deepseek",
+          "score": 194.76000470011763
+        },
+        {
+          "name": "opus",
+          "score": 177.9999542866606
+        },
+        {
+          "name": "neon",
+          "score": 169.35368243505263
+        },
+        {
+          "name": "doubao",
+          "score": 164.25362365098565
+        },
+        {
+          "name": "glm",
+          "score": 100.94243565780515
+        },
+        {
+          "name": "kimi",
+          "score": 59.901914484506364
+        },
+        {
+          "name": "qwen",
+          "score": 39.54142355234073
+        },
+        {
+          "name": "minimax",
+          "score": 35.20827900423858
+        },
+        {
+          "name": "mistral",
+          "score": 12.228038903762346
+        },
+        {
+          "name": "mimo",
+          "score": -315.32647674691566
+        },
+        {
+          "name": "motif",
+          "score": -511.6625550484704
+        },
+        {
+          "name": "k2",
+          "score": -533.1435032030553
+        },
+        {
+          "name": "sarvam",
+          "score": -552.6662285712307
+        },
+        {
+          "name": "cohere",
+          "score": -712.6761543969898
+        }
+      ],
+      "regular_rank": 1,
+      "ranking": {
+        "rating": 194.76000470011763,
+        "rating_ci95": [
+          175.58441434830777,
+          216.50581177619205
+        ],
+        "duel_rating": 257.0022667649459,
+        "duel_rating_ci95": [
+          220.714490843868,
+          299.43034130035204
+        ],
+        "ffa_rating": 132.51774263528938,
+        "ffa_rating_ci95": [
+          122.23052137730444,
+          144.17373603245292
+        ],
+        "rank": 4,
+        "rank_ci95": [
+          4,
+          5
+        ]
+      }
+    }
+  ]
+}

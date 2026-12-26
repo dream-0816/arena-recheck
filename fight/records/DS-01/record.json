@@ -1,0 +1,46 @@
+{
+  "entry": "DS-01",
+  "effort": "max",
+  "model": "deepseek-flash",
+  "upstream": "8368186ced430649a8d615022792804e96727209",
+  "other_unsealed": [],
+  "supervisor": "1d7f6b24a71e7981cceea286dbe56a542899e77a40b2158ba79f958ec767c867",
+  "gateway": "14098a4b4b43c121f415f563231acd77d7030ecede8e9ee21290806a29d66f9e",
+  "builder": "9733c01c11c626d729471b09a487e3f2591a0fa244e77592f15a4968db02fa9c",
+  "started": 1798171208.3353195,
+  "free_gib": 5.179668426513672,
+  "attempts": [
+    {
+      "tools": 152,
+      "tool_errors": 10,
+      "final": true,
+      "started": 1798171208.3644385,
+      "reason": {
+        "kind": "completed"
+      },
+      "code": 0,
+      "seconds": 2706.5679421999957
+    }
+  ],
+  "prompt_sha256": "b48eed59d7608e0e39e4d67ecf7f78f019768d2f2487c0e1754b69ed50386160",
+  "state": "submitted",
+  "used": 2706.5679421999957,
+  "bill": {
+    "requests": 104,
+    "metered": 104,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "cache_hit": 22081664,
+    "uncached": 154769,
+    "output": 170786,
+    "issue": null,
+    "off_peak_estimate_cny": 1.27955
+  },
+  "updated": 1798173914.6241932,
+  "changed": [],
+  "files": {
+    "player.cpp": "f0e46ff6abd9e2d9be521ed6d18093ab7b0e813e28dbef97bcdd5bfb61b00765",
+    "notes.md": "37d66a082cb62af79b8b4ce0365c025d4759c983e2dd7f092a346271825e5f4e"
+  }
+}

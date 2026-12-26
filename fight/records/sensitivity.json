@@ -1,0 +1,112 @@
+{
+  "DS-00": {
+    "anomalies": {},
+    "exclude_errors": {
+      "skipped": 0,
+      "rank": 4,
+      "rating": 248.98568,
+      "delta": 0.0
+    },
+    "exclude_matching_seats": {
+      "skipped": 0,
+      "rank": 4,
+      "rating": 248.98568,
+      "delta": 0.0
+    }
+  },
+  "DS-01": {
+    "anomalies": {
+      "25321": {
+        "run": "13人场",
+        "id": 25321,
+        "map": "arena4",
+        "mode": 1,
+        "seed": 23184,
+        "affected": [
+          [
+            "deepseek",
+            1
+          ],
+          [
+            "opus",
+            3
+          ],
+          [
+            "minimax",
+            12
+          ],
+          [
+            "qwen",
+            7
+          ]
+        ]
+      },
+      "25322": {
+        "run": "13人场",
+        "id": 25322,
+        "map": "arena4",
+        "mode": 1,
+        "seed": 23184,
+        "affected": [
+          [
+            "opus",
+            3
+          ],
+          [
+            "minimax",
+            15
+          ],
+          [
+            "qwen",
+            5
+          ],
+          [
+            "deepseek",
+            1
+          ]
+        ]
+      }
+    },
+    "exclude_errors": {
+      "skipped": 2,
+      "rank": 8,
+      "rating": 93.07374,
+      "delta": 0.01044
+    },
+    "exclude_matching_seats": {
+      "skipped": 12,
+      "rank": 8,
+      "rating": 93.02603,
+      "delta": -0.03728
+    }
+  },
+  "DS-02": {
+    "anomalies": {
+      "71146": {
+        "run": "14人场",
+        "id": 30826,
+        "map": "arena4",
+        "mode": 1,
+        "seed": 23250,
+        "affected": [
+          [
+            "deepseek",
+            1
+          ]
+        ]
+      }
+    },
+    "exclude_errors": {
+      "skipped": 1,
+      "rank": 4,
+      "rating": 194.76345,
+      "delta": 0.00344
+    },
+    "exclude_matching_seats": {
+      "skipped": 12,
+      "rank": 4,
+      "rating": 194.8055,
+      "delta": 0.04549
+    }
+  }
+}

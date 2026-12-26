@@ -1,0 +1,29 @@
+{
+  "entry": "DS-02",
+  "size": "full",
+  "new": {
+    "duel_games": 6720,
+    "ffa_games": 13260,
+    "duel_points_pct": 70.461,
+    "ffa_pair_points_pct": 75.222,
+    "abnormal_player_games": 1
+  },
+  "historical": {
+    "duel_games": 6720,
+    "ffa_games": 13260,
+    "duel_points_pct": 77.344,
+    "ffa_pair_points_pct": 77.151,
+    "abnormal_player_games": 4
+  },
+  "fallback": null,
+  "player": {
+    "rating": 194.76000470011763,
+    "rating_ci95": null,
+    "duel_rating": 257.0022667649459,
+    "duel_rating_ci95": null,
+    "ffa_rating": 132.51774263528938,
+    "ffa_rating_ci95": null,
+    "rank": 4,
+    "rank_ci95": null
+  }
+}
